@@ -1,0 +1,24 @@
+# ─────────────────────────────────────────────────────────
+# QNN for Cell-Free MIMO — Python Requirements
+# Reference: Narottama et al., IEEE TWC Vol. 25, 2026
+# ─────────────────────────────────────────────────────────
+
+# Core
+numpy>=1.24
+matplotlib>=3.7
+scipy>=1.11
+
+# ── Quantum Libraries ──────────────────────────────────────
+# IBM Qiskit  — used for CloudQNN circuit construction & Aer simulation
+qiskit>=1.0.0
+qiskit-aer>=0.14.0          # Statevector / QASM simulator backend
+
+# PennyLane   — used for EdgeQNN (supports autograd via parameter-shift)
+pennylane>=0.35.0
+pennylane-qiskit>=0.35.0    # PennyLane-Qiskit plugin (bridges both)
+
+# ── ML / Autograd (optional, enhances PennyLane training) ──
+torch>=2.0.0                # PyTorch autograd backend for PennyLane
+
+# ── Utilities ──────────────────────────────────────────────
+tqdm>=4.66                  # Progress bars during training
